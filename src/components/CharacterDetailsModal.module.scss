@@ -1,0 +1,99 @@
+.characterModal {
+  .ant-modal-content {
+    border-radius: 12px;
+    overflow: hidden;
+  }
+}
+
+.modalTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1890ff;
+}
+
+.loadingContainer {
+  text-align: center;
+  padding: 40px;
+  
+  p {
+    margin-top: 16px;
+    color: #666;
+  }
+}
+
+.characterContent {
+  padding: 16px 0;
+}
+
+.characterHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 8px;
+}
+
+.characterImage {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-right: 16px;
+}
+
+.characterAvatar {
+  width: 80px;
+  height: 80px;
+  border: 3px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  margin-right: 16px;
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+}
+
+.characterInfo {
+  flex: 1;
+}
+
+.characterName {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #262626;
+}
+
+.hirschTag {
+  font-weight: 600;
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+.characterDetails {
+  .ant-descriptions-item-label {
+    font-weight: 600;
+    color: #595959;
+    background-color: #fafafa;
+  }
+  
+  .ant-descriptions-item-content {
+    color: #262626;
+  }
+}
+
+.detailItem {
+  .ant-tag {
+    font-weight: 500;
+  }
+}
+
+.statusTag {
+  font-weight: 600;
+  padding: 4px 8px;
+}
+
+.favoriteTag {
+  font-weight: 600;
+  padding: 4px 8px;
+}

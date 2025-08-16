@@ -1,0 +1,92 @@
+import { User } from '../types/user';
+
+export const mockUsers: User[] = [
+  {
+    id: 1,
+    fullName: 'Sanchez',
+    locationOrigin: 'Test_1',
+    isFavorite: true,
+    createdDate: '2025-05-13T10:01:00Z',
+    hirschLabel: false,
+  },
+  {
+    id: 2,
+    fullName: 'TestUser_1',
+    locationOrigin: 'Test_2',
+    isFavorite: true,
+    createdDate: '2025-05-12T14:55:00Z',
+    hirschLabel: true,
+  },
+  {
+    id: 11,
+    fullName: 'TestUser_10',
+    locationOrigin: 'Test_10',
+    isFavorite: true,
+    createdDate: '2025-05-12T15:10:00Z',
+    hirschLabel: false,
+  },
+  {
+    id: 101,
+    fullName: 'TestUser_100',
+    locationOrigin: 'Test_100',
+    isFavorite: true,
+    createdDate: '2025-05-12T15:15:00Z',
+    hirschLabel: true,
+  },
+  {
+    id: 102,
+    fullName: 'TestUser_101',
+    locationOrigin: 'Test_101',
+    isFavorite: true,
+    createdDate: '2025-05-12T15:20:00Z',
+    hirschLabel: true,
+  },
+  {
+    id: 103,
+    fullName: 'TestUser_102',
+    locationOrigin: 'Test_102',
+    isFavorite: true,
+    createdDate: '2025-05-12T15:25:00Z',
+    hirschLabel: true,
+  },
+  {
+    id: 104,
+    fullName: 'TestUser_103',
+    locationOrigin: 'Test_103',
+    isFavorite: true,
+    createdDate: '2025-05-12T15:30:00Z',
+    hirschLabel: true,
+  },
+  {
+    id: 105,
+    fullName: 'TestUser_104',
+    locationOrigin: 'Test_104',
+    isFavorite: true,
+    createdDate: '2025-05-12T15:35:00Z',
+    hirschLabel: true,
+  },
+  {
+    id: 106,
+    fullName: 'TestUser_105',
+    locationOrigin: 'Test_105',
+    isFavorite: true,
+    createdDate: '2025-05-12T15:40:00Z',
+    hirschLabel: true,
+  },
+  {
+    id: 107,
+    fullName: 'TestUser_106',
+    locationOrigin: 'Test_106',
+    isFavorite: false,
+    createdDate: '2025-05-12T15:45:00Z',
+    hirschLabel: true,
+  },
+];
+
+export const mockUsersResponse = {
+  users: mockUsers,
+  totalItems: 501,
+  currentPage: 1,
+  itemsPerPage: 25,
+  totalPages: 21,
+};

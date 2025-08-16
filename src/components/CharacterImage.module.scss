@@ -1,0 +1,28 @@
+.characterImage {
+  object-fit: cover;
+  border: 2px solid #f0f0f0;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    border-color: #1890ff;
+    transform: scale(1.05);
+  }
+}
+
+.characterImageSize {
+  width: var(--image-size, 40px);
+  height: var(--image-size, 40px);
+}
+
+.characterAvatar {
+  background-color: #1890ff;
+  color: white;
+  border: 2px solid #f0f0f0;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    border-color: #1890ff;
+    transform: scale(1.05);
+  }
+}
